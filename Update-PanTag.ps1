@@ -1,6 +1,6 @@
 # Update-PanTag.ps1
 Param (
-    [Parameter(Mandatory = $true, HelpMessage = "'cl' for CentryLink and 'sl' for StarLink")][string]$isp
+    [Parameter(Mandatory = $true, HelpMessage = "'cl' for CenturyLink and 'sl' for StarLink")][string]$isp
 )
 
 # Script static inputs
